@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050505">
+<title>Happy Birthday Mama | NEXER GIFTWEB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d4af37;--light:#ffe7a0;--deep:#8c6b20;--bg:#050505;--muted:#b9ad8a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Inter, sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(212,175,55,.10),transparent 48%),radial-gradient(ellipse at 15% 85%,rgba(140,107,32,.08),transparent 40%);z-index:-2}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.particle{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffe7a0;box-shadow:0 0 12px 2px rgba(255,215,100,.7);opacity:0;animation:floatUp linear infinite}
+@keyframes floatUp{0%{transform:translateY(30px) scale(.5);opacity:0}15%{opacity:.8}85%{opacity:.5}100%{transform:translateY(-110vh) scale(1.3);opacity:0}}
+#intro{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse at center,#171207 0%,#070707 55%,#020202 100%);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity 1s,visibility 1s}
+#intro.hide{opacity:0;visibility:hidden}.intro-inner{max-width:650px;animation:rise 1.2s both}.crown{font-size:42px;filter:drop-shadow(0 0 18px #d4af37);margin-bottom:22px}
+.eyebrow{font-size:10px;letter-spacing:5px;color:var(--gold);text-transform:uppercase}.intro-title{font-family:Cinzel,serif;font-size:clamp(25px,6vw,48px);line-height:1.4;letter-spacing:2px;margin:18px 0;color:var(--light);text-shadow:0 0 25px #8c6b20}
+.intro-sub{color:#c7b98f;font-size:14px;line-height:1.8;margin:0 auto 30px;max-width:420px}.gold-btn{border:1px solid var(--gold);background:linear-gradient(135deg,#f8e7a7,#b88b20);color:#100d05;padding:15px 30px;border-radius:2px;font-weight:800;letter-spacing:2px;font-size:11px;cursor:pointer;box-shadow:0 0 25px #d4af3740;transition:.3s}.gold-btn:hover{transform:translateY(-3px);box-shadow:0 0 35px #d4af3780}
+main{opacity:0;transition:opacity 1.3s}main.show{opacity:1}
+section{position:relative;padding:100px 22px;max-width:1050px;margin:auto;text-align:center}.hero{min-height:94vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:80px}
+.hero:before{content:"";position:absolute;width:min(85vw,650px);height:min(85vw,650px);border:1px solid rgba(212,175,55,.14);border-radius:50%;box-shadow:0 0 100px rgba(212,175,55,.07),inset 0 0 100px rgba(212,175,55,.05);z-index:-1}
+.hero-kicker{letter-spacing:6px;color:var(--gold);font-size:11px;text-transform:uppercase}.hero h1{font:700 clamp(38px,9vw,88px)/1.18 Cinzel,serif;margin:24px 0 8px;background:linear-gradient(110deg,#9b7625,#fff0b7,#c69a32,#fff0b7);background-size:200%;color:transparent;background-clip:text;-webkit-background-clip:text;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% center}}.hero-script{font:clamp(42px,9vw,76px) Great Vibes,cursive;color:#fff0bd;text-shadow:0 0 25px #d4af3780;margin:0 0 20px}
+.hero-line{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto 24px}.hero p{max-width:580px;color:#c9c0a9;line-height:1.9;font-size:14px}
+.scroll{margin-top:55px;color:#9d8954;font-size:9px;letter-spacing:4px}.scroll span{display:block;font-size:20px;margin-top:12px;animation:bob 1.5s infinite}@keyframes bob{50%{transform:translateY(7px)}}
+.section-label{color:var(--gold);font-size:10px;letter-spacing:5px;text-transform:uppercase}.section-title{font:600 clamp(27px,5vw,43px) Cinzel,serif;color:var(--light);margin:15px 0 18px}.wish-card{max-width:760px;margin:35px auto 0;padding:clamp(28px,6vw,55px);border:1px solid rgba(212,175,55,.35);background:linear-gradient(145deg,rgba(212,175,55,.09),rgba(255,255,255,.015));position:relative;box-shadow:0 20px 80px #0008}.wish-card:before,.wish-card:after{content:"✦";position:absolute;color:var(--gold);font-size:18px}.wish-card:before{top:14px;left:18px}.wish-card:after{bottom:14px;right:18px}.wish-card p{color:#ddd3b9;font-size:15px;line-height:2;margin:0}.wish-card .bangla{font-size:16px;color:#ffe7a0;margin-top:20px}
+.cake-wrap{margin:38px auto 0;max-width:430px;padding:35px 20px 25px;border:1px solid #8c6b2055;background:radial-gradient(ellipse,rgba(212,175,55,.12),transparent 70%)}
+.cake{position:relative;width:190px;height:150px;margin:25px auto 20px}.cake-top{position:absolute;top:40px;left:10px;width:170px;height:35px;border-radius:50%;background:linear-gradient(#fff0bd,#c69a32);border:2px solid #f8dfa0;z-index:2}.cake-body{position:absolute;top:55px;left:10px;width:170px;height:75px;background:linear-gradient(90deg,#6b4318,#d4af37 45%,#704619);border-radius:0 0 18px 18px;box-shadow:0 12px 25px #0008}.icing{position:absolute;top:61px;left:10px;width:170px;height:25px;border-radius:0 0 50% 50%;background:#fff0bd;z-index:3}.icing:before,.icing:after{content:"";position:absolute;top:8px;width:13px;height:24px;border-radius:0 0 10px 10px;background:#fff0bd}.icing:before{left:40px}.icing:after{right:42px}.candle{position:absolute;z-index:4;top:4px;width:9px;height:42px;border-radius:3px;background:repeating-linear-gradient(45deg,#fff0bd 0 5px,#c99a32 5px 10px)}.c1{left:62px}.c2{left:91px}.c3{left:120px}.flame{position:absolute;top:-18px;left:0;width:10px;height:16px;background:radial-gradient(ellipse at 50% 70%,#fff 0 15%,#ffe77b 35%,#ff8c22 70%,transparent 72%);border-radius:50% 50% 45% 45%;filter:drop-shadow(0 0 8px #ffb52e);animation:flicker .5s infinite alternate;transform-origin:bottom}.flame.off{display:none}@keyframes flicker{to{transform:rotate(7deg) scale(.85)}}
+.cake-note{color:#c9b98f;font-size:12px;line-height:1.8}.gift{font-size:72px;display:inline-block;cursor:pointer;filter:drop-shadow(0 0 18px #d4af3780);transition:.4s;animation:pulse 2s infinite}.gift:hover{transform:scale(1.12) rotate(-5deg)}@keyframes pulse{50%{filter:drop-shadow(0 0 30px #d4af37)}}
+#surprise{max-height:0;overflow:hidden;transition:max-height 1s ease,opacity 1s;opacity:0;color:#ffe7a0;line-height:1.9;font:clamp(23px,5vw,35px) Great Vibes,cursive;margin:0 auto;max-width:600px}#surprise.open{max-height:250px;opacity:1;margin-top:24px}
+footer{padding:35px 20px 45px;text-align:center;border-top:1px solid #d4af3725;color:#8e805d;font-size:9px;letter-spacing:3px}footer strong{display:block;color:var(--gold);font:600 13px Cinzel,serif;margin-bottom:10px}
+.reveal{opacity:0;transform:translateY(30px);transition:all .9s}.reveal.visible{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:600px){section{padding:78px 20px}.hero{min-height:90vh}.wish-card p{font-size:13px}.intro-title{letter-spacing:1px}.eyebrow{letter-spacing:3px}}
+</style>
+</head>
+<body>
+<div id="particles"></div>
+<div id="intro">
+  <div class="intro-inner">
+    <div class="eyebrow">A little surprise, made with love</div>
+    <h1 class="intro-title">A SPECIAL DAY<br>FOR SOMEONE SPECIAL</h1>
+    <p class="intro-sub">A little celebration for a wonderful person. Ready to open your surprise?</p>
+    <button class="gold-btn" id="openBtn">✦ &nbsp; TAP TO OPEN &nbsp; ✦</button>
+  </div>
+</div>
+<main id="site">
+  <section class="hero">
+    <div class="hero-kicker">Today is all about you</div>
+    <h1>HAPPY<br>BIRTHDAY</h1>
+    <div class="hero-script">Dear Mama</div>
+    <div class="hero-line"></div>
+    <p>Wishing you a day filled with happiness, peace, good health and countless beautiful moments. You deserve all the wonderful things life has to offer.</p>
+    <div class="scroll">SCROLL TO EXPLORE <span>⌄</span></div>
+  </section>
+
+  <section class="reveal">
+    <div class="section-label">A message from the heart</div>
+    <h2 class="section-title">A Special Wish</h2>
+    <div class="wish-card">
+      <p>Dear Mama,<br>May your birthday bring you endless happiness, good health, success and peace. Thank you for being such a special part of our family. May every new day bring you more reasons to smile, and may all your dreams come true.</p>
+      <p class="bangla">শুভ জন্মদিন, মামা! ❤️ আপনার জীবন সুখ, শান্তি, সুস্বাস্থ্য আর আনন্দে ভরে উঠুক। সবসময় হাসিখুশি থাকুন। আপনার প্রতিটি দিন হয়ে উঠুক সুন্দর ও স্মরণীয়।</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="section-label">Make a birthday wish</div>
+    <h2 class="section-title">A Cake Just For You</h2>
+    <div class="cake-wrap">
+      <div class="cake" aria-label="Birthday cake">
+        <div class="candle c1"><span class="flame"></span></div>
+        <div class="candle c2"><span class="flame"></span></div>
+        <div class="candle c3"><span class="flame"></span></div>
+        <div class="cake-top"></div><div class="cake-body"></div><div class="icing"></div>
+      </div>
+      <p class="cake-note" id="cakeNote">Close your eyes, make a wish, then tap the button below to blow out the candles.</p>
+      <button class="gold-btn" id="blowBtn">✦ &nbsp; BLOW THE CANDLES &nbsp; ✦</button>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="section-label">One last surprise</div>
+    <h2 class="section-title">A Gift For Mama</h2>
+    <p class="cake-note">Tap the golden gift to reveal a little message.</p>
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open surprise gift">🎁</div>
+    <div id="surprise">You are truly appreciated, Mama.<br>May your smile shine brighter every year.<br>With love, from your nephew. ❤️</div>
+  </section>
+  <footer><strong>MADE BY NEXER GIFTWEB</strong>MORE THAN JUST A GIFT · MADE WITH LOVE ♡</footer>
+</main>
+<script>
+const intro=document.getElementById('intro'),site=document.getElementById('site');
+document.getElementById('openBtn').addEventListener('click',()=>{intro.classList.add('hide');site.classList.add('show');window.scrollTo({top:0,behavior:'smooth'});});
+const particleBox=document.getElementById('particles');
+for(let i=0;i<38;i++){const p=document.createElement('i');p.className='particle';p.style.left=Math.random()*100+'%';p.style.bottom=(-Math.random()*100)+'px';p.style.animationDuration=(7+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*15)+'s';p.style.opacity=Math.random();particleBox.appendChild(p);}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('blowBtn').addEventListener('click',()=>{document.querySelectorAll('.flame').forEach(f=>f.classList.add('off'));document.getElementById('cakeNote').textContent='Your wish is on its way! May it come true. Happy Birthday, Mama!';document.getElementById('blowBtn').textContent='✦ WISH MADE ✦';document.getElementById('blowBtn').disabled=true;});
+function openGift(){document.getElementById('surprise').classList.toggle('open');document.getElementById('gift').textContent='💝';}
+document.getElementById('gift').addEventListener('click',openGift);
+document.getElementById('gift').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}});
+</script>
+</body>
+</html>
